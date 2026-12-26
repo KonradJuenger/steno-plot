@@ -1,0 +1,24 @@
+[project]
+name = "steno-plot"
+version = "0.2.0"
+description = "Local German and English speech to handwriting for a GRBL pen plotter"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "moonshine-voice==0.1.6",
+    "numpy==2.5.5",
+    "onnxruntime==1.23.2",
+    "pyside6-essentials==6.12.1",
+    "pyserial==3.5",
+    "sounddevice==0.5.6",
+    "soxr>=1.2.0",
+    "sherpa-onnx==2.0.4",
+]
+
+[dependency-groups]
+dev = ["pytest==9.2.0", "ruff==0.17.8"]
+build = ["pyinstaller==6.22.3"]
+
+[tool.uv]
+environments = ["sys_platform == 'win32' and platform_machine == 'AMD64'"]

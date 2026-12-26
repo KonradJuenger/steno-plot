@@ -1,1 +1,14 @@
 ref/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+models/
+*.spec
+
+# Local design tools and working notes
+/.impeccable/
+/DESIGN.md
+/PRODUCT.md
